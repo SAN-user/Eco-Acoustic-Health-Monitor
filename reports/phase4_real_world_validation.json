@@ -1,0 +1,566 @@
+{
+  "phase3_audit_reproduction": {
+    "xc509417_duration_sec": 326.44475,
+    "aed_candidate_events": 86,
+    "adjacent_window_overlap_pct": 81.2,
+    "fixed_window_vs_event_rate_conflation": true,
+    "accepted_accuracy_denominators": {
+      "model_a": 339,
+      "model_b": 328,
+      "model_c": 317
+    },
+    "85_7_pct_claim_scope": "Raw classifier predictions on 21 background segments; not end-to-end user alerts"
+  },
+  "event_detection_evaluation": {
+    "method_a_fixed": {
+      "candidate_events": 129,
+      "ground_truth_events": 25,
+      "true_positive_events": 42,
+      "false_positive_events": 87,
+      "missed_calls": 2,
+      "event_precision": 32.56,
+      "event_recall": 95.45,
+      "event_f1": 48.55,
+      "mean_timing_error_sec": 1.268
+    },
+    "method_b_aed_broad": {
+      "candidate_events": 86,
+      "ground_truth_events": 25,
+      "true_positive_events": 24,
+      "false_positive_events": 62,
+      "missed_calls": 3,
+      "event_precision": 27.91,
+      "event_recall": 88.89,
+      "event_f1": 42.48,
+      "mean_timing_error_sec": 0.263
+    },
+    "method_c_spectral_flux": {
+      "candidate_events": 18,
+      "ground_truth_events": 25,
+      "true_positive_events": 12,
+      "false_positive_events": 6,
+      "missed_calls": 13,
+      "event_precision": 66.67,
+      "event_recall": 48.0,
+      "event_f1": 55.81,
+      "mean_timing_error_sec": 6.762
+    }
+  },
+  "species_classification_evaluation": {
+    "subset_1_birds_only": {
+      "total_segments": 406,
+      "model_a_acc": 52.46,
+      "model_b_acc": 52.71,
+      "model_c_acc": 52.22,
+      "model_a_f1": 52.43,
+      "model_b_f1": 52.87,
+      "model_c_f1": 53.47
+    },
+    "subset_2_complete_pipeline": {
+      "total_segments": 427,
+      "model_c_overall_acc": 53.86,
+      "model_c_overall_f1": 55.05,
+      "model_c_rec_majority_acc": 68.42,
+      "model_c_rec_majority_f1": 67.7,
+      "per_class_report": {
+        "asian_koel": {
+          "precision": 0.14049586776859505,
+          "recall": 0.7083333333333334,
+          "f1-score": 0.23448275862068965,
+          "support": 24.0
+        },
+        "background": {
+          "precision": 0.5142857142857142,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.6428571428571429,
+          "support": 21.0
+        },
+        "bulbul": {
+          "precision": 0.6410256410256411,
+          "recall": 0.16556291390728478,
+          "f1-score": 0.2631578947368421,
+          "support": 151.0
+        },
+        "house_crow": {
+          "precision": 0.9111111111111111,
+          "recall": 0.5616438356164384,
+          "f1-score": 0.6949152542372882,
+          "support": 73.0
+        },
+        "myna": {
+          "precision": 0.47,
+          "recall": 1.0,
+          "f1-score": 0.6394557823129252,
+          "support": 47.0
+        },
+        "peacock": {
+          "precision": 0.9425287356321839,
+          "recall": 0.7387387387387387,
+          "f1-score": 0.8282828282828283,
+          "support": 111.0
+        },
+        "accuracy": 0.5386416861826698,
+        "macro avg": {
+          "precision": 0.6032411783038741,
+          "recall": 0.6719036131231088,
+          "f1-score": 0.550525276841286,
+          "support": 427.0
+        },
+        "weighted avg": {
+          "precision": 0.7123854177695588,
+          "recall": 0.5386416861826698,
+          "f1-score": 0.5423584486641293,
+          "support": 427.0
+        }
+      }
+    }
+  },
+  "distractor_evaluation": {
+    "total_distractor_recordings": 15,
+    "model_a_false_alerts": 7,
+    "model_b_false_alerts": 11,
+    "model_c_false_alerts": 4,
+    "recordings": [
+      {
+        "filename": "cat_1-34094-A-5.wav",
+        "category": "domestic_animal",
+        "subcategory": "cat_meow",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.45,
+          "margin": 0.2,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "peacock",
+          "conf": 0.339,
+          "margin": 0.083,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_c": {
+          "pred": "peacock",
+          "conf": 0.378,
+          "margin": 0.149,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "filename": "cat_1-47819-A-5.wav",
+        "category": "domestic_animal",
+        "subcategory": "cat_meow",
+        "model_a": {
+          "pred": "myna",
+          "conf": 0.26,
+          "margin": 0.03,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "peacock",
+          "conf": 0.254,
+          "margin": 0.049,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_c": {
+          "pred": "peacock",
+          "conf": 0.241,
+          "margin": 0.058,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "cat_1-56380-A-5.wav",
+        "category": "domestic_animal",
+        "subcategory": "cat_meow",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.41,
+          "margin": 0.16,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "peacock",
+          "conf": 0.401,
+          "margin": 0.171,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0.428,
+          "margin": 0.256,
+          "status": "ACCEPTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "dog_1-100032-A-0.wav",
+        "category": "domestic_animal",
+        "subcategory": "dog_bark",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.31,
+          "margin": 0.08,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.489,
+          "margin": 0.311,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0.403,
+          "margin": 0.08,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "dog_1-110389-A-0.wav",
+        "category": "domestic_animal",
+        "subcategory": "dog_bark",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.24,
+          "margin": 0.02,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.364,
+          "margin": 0.128,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0.361,
+          "margin": 0.127,
+          "status": "ACCEPTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "dog_1-30226-A-0.wav",
+        "category": "domestic_animal",
+        "subcategory": "dog_bark",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.43,
+          "margin": 0.15,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.595,
+          "margin": 0.386,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "house_crow",
+          "conf": 0.433,
+          "margin": 0.179,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "filename": "poultry_rooster_1-26806-A-1.wav",
+        "category": "poultry",
+        "subcategory": "rooster_crow",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.41,
+          "margin": 0.16,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "peacock",
+          "conf": 0.441,
+          "margin": 0.153,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0.323,
+          "margin": 0.022,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "poultry_rooster_1-27724-A-1.wav",
+        "category": "poultry",
+        "subcategory": "rooster_crow",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.24,
+          "margin": 0.01,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.39,
+          "margin": 0.144,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0.456,
+          "margin": 0.22,
+          "status": "ACCEPTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "poultry_hen_1-18074-A-6.wav",
+        "category": "poultry",
+        "subcategory": "hen_cluck",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.32,
+          "margin": 0.07,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.492,
+          "margin": 0.303,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "house_crow",
+          "conf": 0.321,
+          "margin": 0.055,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "poultry_hen_1-31251-A-6.wav",
+        "category": "poultry",
+        "subcategory": "hen_cluck",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.31,
+          "margin": 0.01,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "bulbul",
+          "conf": 0.392,
+          "margin": 0.129,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "bulbul",
+          "conf": 0.382,
+          "margin": 0.137,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "filename": "nontarget_chirping_1-100038-A-14.wav",
+        "category": "nontarget_bird",
+        "subcategory": "chirping_birds",
+        "model_a": {
+          "pred": "myna",
+          "conf": 0.71,
+          "margin": 0.56,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "myna",
+          "conf": 0.734,
+          "margin": 0.648,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "myna",
+          "conf": 0.744,
+          "margin": 0.647,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "filename": "nontarget_chirping_1-34495-A-14.wav",
+        "category": "nontarget_bird",
+        "subcategory": "chirping_birds",
+        "model_a": {
+          "pred": "bulbul",
+          "conf": 0.41,
+          "margin": 0.17,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "bulbul",
+          "conf": 0.376,
+          "margin": 0.143,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "bulbul",
+          "conf": 0.347,
+          "margin": 0.08,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "nontarget_chirping_1-34497-A-14.wav",
+        "category": "nontarget_bird",
+        "subcategory": "chirping_birds",
+        "model_a": {
+          "pred": "myna",
+          "conf": 0.35,
+          "margin": 0.03,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "myna",
+          "conf": 0.345,
+          "margin": 0.036,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_c": {
+          "pred": "myna",
+          "conf": 0.264,
+          "margin": 0.002,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "mammal_cow_1-16568-A-3.wav",
+        "category": "farm_mammal",
+        "subcategory": "cow_moo",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.32,
+          "margin": 0.01,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.573,
+          "margin": 0.402,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0.454,
+          "margin": 0.197,
+          "status": "ACCEPTED",
+          "false_alert": false
+        }
+      },
+      {
+        "filename": "mammal_sheep_1-121951-A-8.wav",
+        "category": "farm_mammal",
+        "subcategory": "sheep_bleat",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.42,
+          "margin": 0.18,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_b": {
+          "pred": "house_crow",
+          "conf": 0.345,
+          "margin": 0.006,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_c": {
+          "pred": "peacock",
+          "conf": 0.322,
+          "margin": 0.003,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      }
+    ]
+  },
+  "rejection_gate_tradeoff": [
+    {
+      "confidence_threshold": 0.25,
+      "margin_threshold": 0.08,
+      "accepted_count": 333,
+      "coverage_pct": 77.99,
+      "accepted_accuracy_pct": 61.26,
+      "rejection_rate_pct": 22.01
+    },
+    {
+      "confidence_threshold": 0.3,
+      "margin_threshold": 0.08,
+      "accepted_count": 330,
+      "coverage_pct": 77.28,
+      "accepted_accuracy_pct": 61.82,
+      "rejection_rate_pct": 22.72
+    },
+    {
+      "confidence_threshold": 0.35,
+      "margin_threshold": 0.08,
+      "accepted_count": 317,
+      "coverage_pct": 74.24,
+      "accepted_accuracy_pct": 64.04,
+      "rejection_rate_pct": 25.76
+    },
+    {
+      "confidence_threshold": 0.4,
+      "margin_threshold": 0.08,
+      "accepted_count": 291,
+      "coverage_pct": 68.15,
+      "accepted_accuracy_pct": 69.07,
+      "rejection_rate_pct": 31.85
+    },
+    {
+      "confidence_threshold": 0.45,
+      "margin_threshold": 0.08,
+      "accepted_count": 230,
+      "coverage_pct": 53.86,
+      "accepted_accuracy_pct": 74.78,
+      "rejection_rate_pct": 46.14
+    },
+    {
+      "confidence_threshold": 0.5,
+      "margin_threshold": 0.08,
+      "accepted_count": 187,
+      "coverage_pct": 43.79,
+      "accepted_accuracy_pct": 80.21,
+      "rejection_rate_pct": 56.21
+    }
+  ]
+}

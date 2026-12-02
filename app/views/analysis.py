@@ -104,7 +104,10 @@ def render_analysis_page():
         if not wildlife_results or str(Path(wildlife_results.get("file_path", "")).resolve()) != str(Path(file_path).resolve()):
             with st.spinner("🌿 Extracting Module 4 Acoustic Features & Checking 5-Class Wildlife Model..."):
                 try:
-                    wildlife_results = run_wildlife_inference(prep_data if prep_data else file_path)
+                    wildlife_results = run_wildlife_inference(
+                        prep_data if prep_data else file_path,
+                        ast_results=analysis_results
+                    )
                     set_state("wildlife_results", wildlife_results)
                 except Exception as e_w:
                     st.error(f"❌ Module 4 Feature Extraction Failed: {str(e_w)}")
@@ -137,16 +140,39 @@ def render_analysis_page():
             )
 
         with r2:
-            w_name = wildlife_results.get("predicted_species", "N/A") if wildlife_results else "N/A"
-            w_pct = f"{wildlife_results.get('confidence_pct', 0.0):.0f}%" if wildlife_results and wildlife_results.get('confidence_pct') else ""
+            w_state = wildlife_results.get("result_state", "SPECIES_DETECTED") if wildlife_results else "NO_AUDIO"
+            if w_state == "SILENCE":
+                w_name = "Silence"
+                w_color = "#94A3B8"
+                w_sub = "Low Energy Signal"
+            elif w_state == "NO_ANIMAL":
+                w_name = "No Animal"
+                w_color = "#60A5FA"
+                w_sub = "Ambient / Environmental"
+            elif w_state == "SPECIES_UNCERTAIN":
+                w_name = "Uncertain"
+                w_color = "#FBBF24"
+                cands = wildlife_results.get("candidate_species", [])
+                c_str = f"Top: {cands[0]}" if cands else "Ambiguous"
+                w_sub = c_str
+            elif w_state == "NO_AUDIO":
+                w_name = "No Audio"
+                w_color = "#F87171"
+                w_sub = "Invalid Audio File"
+            else:
+                w_name = wildlife_results.get("predicted_species", "N/A") if wildlife_results else "N/A"
+                w_color = "#34D399"
+                w_pct = f"{wildlife_results.get('confidence_pct', 0.0):.0f}%" if wildlife_results and wildlife_results.get('confidence_pct') else ""
+                w_sub = f"Model Score: <b style='color: #F8FAFC;'>{w_pct}</b>" if w_pct else "Active"
+
             st.markdown(
                 textwrap.dedent(f"""
                 <div class="eco-stat-card" style="background: #14201C; border: 1px solid #243630; border-radius: 14px; padding: 1.25rem; text-align: center;">
-                    <div style="font-size: 0.775rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.05em;">🐦 Wildlife Prediction</div>
-                    <div style="font-size: 1.35rem; font-weight: 800; color: #34D399; margin: 0.4rem 0; line-height: 1.2;">
+                    <div style="font-size: 0.775rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.05em;">🐦 Wildlife Status</div>
+                    <div style="font-size: 1.25rem; font-weight: 800; color: {w_color}; margin: 0.4rem 0; line-height: 1.2;">
                         {w_name}
                     </div>
-                    <div style="font-size: 0.8rem; color: #94A3B8;">Confidence: <b style="color: #F8FAFC;">{w_pct}</b></div>
+                    <div style="font-size: 0.8rem; color: #94A3B8;">{w_sub}</div>
                 </div>
                 """).strip(),
                 unsafe_allow_html=True
@@ -234,38 +260,118 @@ def render_analysis_page():
             st.markdown("</div>", unsafe_allow_html=True)
 
         # 7. Wildlife Classifier & Probability Distribution Section
-        if wildlife_results and wildlife_results.get("model_trained"):
+        if wildlife_results:
+            w_state = wildlife_results.get("result_state", "SPECIES_DETECTED")
+            state_desc = wildlife_results.get("state_description", "")
             w_top = wildlife_results.get("top_predictions", [])
+            ac_prof = wildlife_results.get("acoustic_profile", {})
+
             st.markdown(
                 textwrap.dedent("""
                 <div style="background: #14201C; border: 1px solid #243630; border-radius: 14px; padding: 1.25rem; margin-bottom: 1.5rem;">
                     <div style="font-size: 1.1rem; font-weight: 700; color: #F8FAFC; margin-bottom: 0.2rem;">
-                        🌿 Wildlife Acoustic Probability Distribution
+                        🌿 Wildlife Acoustic Analysis & Species Profiling
                     </div>
                     <div style="font-size: 0.825rem; color: #94A3B8; margin-bottom: 1rem;">
-                        <i>Model supports five target acoustic classes.</i> Predicted probabilities for bioacoustic soundscape profiles:
+                        Multi-stage bioacoustic detection logic with energy gating, AST animal pre-filtering, and Random Forest ensemble verification.
                     </div>
                 """).strip(),
                 unsafe_allow_html=True
             )
 
-            for item in w_top:
-                sp_disp = item["species"]
-                pct_val = item["pct"]
+            # State-specific status banner
+            if w_state == "SILENCE":
                 st.markdown(
                     textwrap.dedent(f"""
-                    <div style="margin-bottom: 0.75rem;">
-                        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; margin-bottom: 0.25rem;">
-                            <span style="font-weight: 600; color: #F8FAFC;">{sp_disp}</span>
-                            <span style="font-weight: 700; color: #10B981;">{pct_val:.1f}%</span>
+                    <div style="background: rgba(148, 163, 184, 0.12); border: 1px solid rgba(148, 163, 184, 0.35); border-radius: 10px; padding: 1rem; margin-bottom: 1rem;">
+                        <div style="font-weight: 800; color: #94A3B8; font-size: 0.95rem;">
+                            🔇 No Audio Detected — Recording Contains Silence
                         </div>
-                        <div style="background: #0B1311; border: 1px solid #243630; height: 10px; border-radius: 5px; overflow: hidden;">
-                            <div style="background: linear-gradient(90deg, #059669, #10B981); height: 100%; width: {min(100, max(2, pct_val))}%;"></div>
+                        <div style="font-size: 0.825rem; color: #CBD5E1; margin-top: 0.25rem;">
+                            {state_desc} Species classification bypassed to prevent false-positive predictions on low-energy signal.
                         </div>
                     </div>
                     """).strip(),
                     unsafe_allow_html=True
                 )
+            elif w_state == "NO_ANIMAL":
+                st.markdown(
+                    textwrap.dedent(f"""
+                    <div style="background: rgba(96, 165, 250, 0.12); border: 1px solid rgba(96, 165, 250, 0.35); border-radius: 10px; padding: 1rem; margin-bottom: 1rem;">
+                        <div style="font-weight: 800; color: #60A5FA; font-size: 0.95rem;">
+                            🍃 Audio Present — No Animal Sound Detected
+                        </div>
+                        <div style="font-size: 0.825rem; color: #BFDBFE; margin-top: 0.25rem;">
+                            {state_desc}. Wildlife species classification bypassed to avoid forcing a bird prediction on non-animal soundscapes.
+                        </div>
+                    </div>
+                    """).strip(),
+                    unsafe_allow_html=True
+                )
+            elif w_state == "SPECIES_UNCERTAIN":
+                cands = wildlife_results.get("candidate_species", ["Unknown", "Unknown"])
+                st.markdown(
+                    textwrap.dedent(f"""
+                    <div style="background: rgba(251, 191, 36, 0.12); border: 1px solid rgba(251, 191, 36, 0.35); border-radius: 10px; padding: 1rem; margin-bottom: 1rem;">
+                        <div style="font-weight: 800; color: #FBBF24; font-size: 0.95rem;">
+                            ⚠️ Animal Sound Detected — Species Uncertain
+                        </div>
+                        <div style="font-size: 0.825rem; color: #FDE68A; margin-top: 0.25rem;">
+                            {state_desc}
+                        </div>
+                    </div>
+                    """).strip(),
+                    unsafe_allow_html=True
+                )
+            elif w_state == "SPECIES_DETECTED":
+                st.markdown(
+                    textwrap.dedent(f"""
+                    <div style="background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 10px; padding: 1rem; margin-bottom: 1rem;">
+                        <div style="font-weight: 800; color: #34D399; font-size: 0.95rem;">
+                            ✅ Supported Wildlife Species Detected: {wildlife_results.get('predicted_species')}
+                        </div>
+                        <div style="font-size: 0.825rem; color: #A7F3D0; margin-top: 0.25rem;">
+                            {state_desc}
+                        </div>
+                    </div>
+                    """).strip(),
+                    unsafe_allow_html=True
+                )
+
+            # Render class probabilities if animal detected or model evaluated
+            if w_top:
+                st.markdown("<div style='font-size: 0.9rem; font-weight: 700; color: #F8FAFC; margin: 0.75rem 0 0.5rem 0;'>Target Species Probability Distribution (5 Supported Classes):</div>", unsafe_allow_html=True)
+                for item in w_top:
+                    sp_disp = item["species"]
+                    pct_val = item["pct"]
+                    st.markdown(
+                        textwrap.dedent(f"""
+                        <div style="margin-bottom: 0.75rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; margin-bottom: 0.25rem;">
+                                <span style="font-weight: 600; color: #F8FAFC;">{sp_disp}</span>
+                                <span style="font-weight: 700; color: #10B981;">{pct_val:.1f}%</span>
+                            </div>
+                            <div style="background: #0B1311; border: 1px solid #243630; height: 10px; border-radius: 5px; overflow: hidden;">
+                                <div style="background: linear-gradient(90deg, #059669, #10B981); height: 100%; width: {min(100, max(2, pct_val))}%;"></div>
+                            </div>
+                        </div>
+                        """).strip(),
+                        unsafe_allow_html=True
+                    )
+
+            # Render measured acoustic feature profile if available
+            if ac_prof:
+                st.markdown("<div style='font-size: 0.85rem; font-weight: 700; color: #94A3B8; margin-top: 1rem; margin-bottom: 0.4rem;'>Extracted Acoustic Profile (Librosa):</div>", unsafe_allow_html=True)
+                c_f1, c_f2, c_f3 = st.columns(3)
+                with c_f1:
+                    st.markdown(f"<span style='color: #64748B; font-size: 0.8rem;'>Spectral Centroid:</span> <b style='color: #F8FAFC; font-size: 0.8rem;'>{ac_prof.get('spectral_centroid_hz', 0.0):.1f} Hz</b>", unsafe_allow_html=True)
+                    st.markdown(f"<span style='color: #64748B; font-size: 0.8rem;'>Spectral Bandwidth:</span> <b style='color: #F8FAFC; font-size: 0.8rem;'>{ac_prof.get('spectral_bandwidth_hz', 0.0):.1f} Hz</b>", unsafe_allow_html=True)
+                with c_f2:
+                    st.markdown(f"<span style='color: #64748B; font-size: 0.8rem;'>Spectral Rolloff:</span> <b style='color: #F8FAFC; font-size: 0.8rem;'>{ac_prof.get('spectral_rolloff_hz', 0.0):.1f} Hz</b>", unsafe_allow_html=True)
+                    st.markdown(f"<span style='color: #64748B; font-size: 0.8rem;'>Zero Crossing Rate:</span> <b style='color: #F8FAFC; font-size: 0.8rem;'>{ac_prof.get('zero_crossing_rate', 0.0):.4f}</b>", unsafe_allow_html=True)
+                with c_f3:
+                    st.markdown(f"<span style='color: #64748B; font-size: 0.8rem;'>RMS Energy:</span> <b style='color: #F8FAFC; font-size: 0.8rem;'>{ac_prof.get('rms_energy', 0.0):.4f}</b>", unsafe_allow_html=True)
+                    st.markdown(f"<span style='color: #64748B; font-size: 0.8rem;'>Latency:</span> <b style='color: #F8FAFC; font-size: 0.8rem;'>{wildlife_results.get('inference_latency_sec', 0.0):.3f}s</b>", unsafe_allow_html=True)
 
             st.markdown("</div>", unsafe_allow_html=True)
 

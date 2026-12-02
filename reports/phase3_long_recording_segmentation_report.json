@@ -1,0 +1,241 @@
+{
+  "audit_verification": {
+    "zero_leakage": true,
+    "train_recordings": 148,
+    "test_recordings": 38,
+    "test_segments": 427,
+    "segment_level_accuracy": 53.86,
+    "recording_level_majority_accuracy": 68.42
+  },
+  "frequency_filter_comparison": [
+    {
+      "species": "house_crow",
+      "filename": "XC1096409.mp3",
+      "rms_raw": 0.0439,
+      "retention_narrow_1.5_6.5khz_pct": 78.9,
+      "retention_broad_0.8_7.0khz_pct": 97.3,
+      "energy_loss_in_narrow_pct": 18.4
+    },
+    {
+      "species": "peacock",
+      "filename": "XC1137972.mp3",
+      "rms_raw": 0.0348,
+      "retention_narrow_1.5_6.5khz_pct": 82.0,
+      "retention_broad_0.8_7.0khz_pct": 96.5,
+      "energy_loss_in_narrow_pct": 14.5
+    },
+    {
+      "species": "bulbul",
+      "filename": "XC1107305.mp3",
+      "rms_raw": 0.0374,
+      "retention_narrow_1.5_6.5khz_pct": 62.7,
+      "retention_broad_0.8_7.0khz_pct": 65.8,
+      "energy_loss_in_narrow_pct": 3.1
+    },
+    {
+      "species": "asian_koel",
+      "filename": "XC1163239.mp3",
+      "rms_raw": 0.0256,
+      "retention_narrow_1.5_6.5khz_pct": 33.8,
+      "retention_broad_0.8_7.0khz_pct": 92.7,
+      "energy_loss_in_narrow_pct": 58.9
+    },
+    {
+      "species": "myna",
+      "filename": "XC1046767.mp3",
+      "rms_raw": 0.0472,
+      "retention_narrow_1.5_6.5khz_pct": 17.1,
+      "retention_broad_0.8_7.0khz_pct": 17.4,
+      "energy_loss_in_narrow_pct": 0.3
+    }
+  ],
+  "false_events_per_minute": [
+    {
+      "category": "Silence (Digital)",
+      "filename": "silence_digital_zero.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 0.0
+    },
+    {
+      "category": "Room Noise",
+      "filename": "noise_quiet_room_tone.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 12.0
+    },
+    {
+      "category": "50Hz Mains Hum",
+      "filename": "noise_mains_hum_50hz.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 12.0
+    },
+    {
+      "category": "Rain Shower",
+      "filename": "rain_1-17367-A-10.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 12.0
+    },
+    {
+      "category": "Wind Gusts",
+      "filename": "wind_1-137296-A-16.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 12.0
+    },
+    {
+      "category": "Traffic Engine",
+      "filename": "engine_1-18527-A-44.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 12.0
+    },
+    {
+      "category": "Human Speech (Male)",
+      "filename": "speech_acclivity_timehascome.wav",
+      "duration_sec": 28.0,
+      "fixed_window_events_per_min": 21.4,
+      "aed_narrow_events_per_min": 12.9,
+      "aed_broad_events_per_min": 27.9,
+      "spectral_flux_events_per_min": 15.0
+    },
+    {
+      "category": "Human Speech (Female)",
+      "filename": "speech_speedenza_memory.wav",
+      "duration_sec": 37.9,
+      "fixed_window_events_per_min": 22.1,
+      "aed_narrow_events_per_min": 15.8,
+      "aed_broad_events_per_min": 20.6,
+      "spectral_flux_events_per_min": 11.1
+    },
+    {
+      "category": "Crickets/Insects",
+      "filename": "crickets_1-57316-A-13.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 0.0,
+      "aed_broad_events_per_min": 0.0,
+      "spectral_flux_events_per_min": 12.0
+    },
+    {
+      "category": "Frogs",
+      "filename": "frog_1-15689-A-4.wav",
+      "duration_sec": 5.0,
+      "fixed_window_events_per_min": 12.0,
+      "aed_narrow_events_per_min": 36.0,
+      "aed_broad_events_per_min": 36.0,
+      "spectral_flux_events_per_min": 36.0
+    }
+  ],
+  "xc509417_investigation": {
+    "duration_sec": 326.44475,
+    "method_a_fixed_segments": 129,
+    "fixed_predictions_model_c": {
+      "asian_koel": 100,
+      "bulbul": 17,
+      "myna": 12
+    },
+    "method_b_aed_call_segments": 86,
+    "aed_call_predictions_model_c": {
+      "asian_koel": 67,
+      "myna": 11,
+      "bulbul": 8
+    },
+    "bulbul_detections_on_calls": 8,
+    "method_b_aed_ambient_segments": 13,
+    "ambient_predictions_model_c": {
+      "asian_koel": 7,
+      "myna": 3,
+      "bulbul": 3
+    },
+    "ambient_suppressed_as_bg_or_rejected": 10
+  },
+  "non_target_animals": [
+    {
+      "animal": "Dog Barking",
+      "aed_events": 1,
+      "model_c_pred": "background",
+      "confidence": 0.403,
+      "margin": 0.08,
+      "rejection_status": "REJECTED"
+    },
+    {
+      "animal": "Cat Meowing",
+      "aed_events": 2,
+      "model_c_pred": "peacock",
+      "confidence": 0.378,
+      "margin": 0.149,
+      "rejection_status": "ACCEPTED"
+    }
+  ],
+  "signal_unit_tests": [
+    {
+      "test_case": "Digital Silence",
+      "expected_events": 0,
+      "detected_events": 0,
+      "passed": true
+    },
+    {
+      "test_case": "50Hz Mains Hum",
+      "expected_events": 0,
+      "detected_events": 0,
+      "passed": true
+    },
+    {
+      "test_case": "Wind Rumble (<300Hz)",
+      "expected_events": 0,
+      "detected_events": 0,
+      "passed": true
+    },
+    {
+      "test_case": "Clean Bird Call (house_crow)",
+      "expected_events": ">0",
+      "detected_events": 3,
+      "passed": true
+    },
+    {
+      "test_case": "Clean Bird Call (peacock)",
+      "expected_events": ">0",
+      "detected_events": 1,
+      "passed": true
+    },
+    {
+      "test_case": "Clean Bird Call (bulbul)",
+      "expected_events": ">0",
+      "detected_events": 5,
+      "passed": true
+    },
+    {
+      "test_case": "Clean Bird Call (asian_koel)",
+      "expected_events": ">0",
+      "detected_events": 7,
+      "passed": true
+    },
+    {
+      "test_case": "Clean Bird Call (myna)",
+      "expected_events": ">0",
+      "detected_events": 3,
+      "passed": true
+    },
+    {
+      "test_case": "Empty Audio Array",
+      "expected_events": 0,
+      "detected_events": 0,
+      "passed": true
+    }
+  ]
+}

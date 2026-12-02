@@ -1,0 +1,7 @@
+# Audacity Label Track Format for Asian Koel (XC1069297)
+# Columns: <start_seconds>\t<end_seconds>\t<label>
+# Permitted labels: asian_koel (or koel), unknown (for degraded/uncertain calls)
+# Note: Point labels (start == end) are rejected. End time must be strictly <= 12.95s.
+# Replace the sample rows below with actual human-annotated timestamps:
+# 1.250000	1.650000	asian_koel
+# 1.800000	2.250000	asian_koel

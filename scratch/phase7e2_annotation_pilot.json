@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "7E.2",
+  "purpose": "EAHM Phase 7E.2 Human Call Annotation Pilot Review Session",
+  "created_at": "2026-10-19T16:34:26Z",
+  "last_updated": "2026-10-21T15:37:36Z",
+  "reviewer_id": "human_reviewer_conversation_session",
+  "pilot_summary": {
+    "status": "CANDIDATE_INTERVALS_LOGGED_AWAITING_INDEPENDENT_VERIFICATION",
+    "human_interaction_available_in_env": true,
+    "selected_recordings_count": 3,
+    "recordings_with_human_observations": 3,
+    "recordings_with_candidate_intervals": 1,
+    "total_candidate_slots": 15,
+    "human_provided_candidate_intervals_count": 3,
+    "human_reviewed_discrete_intervals_count": 3,
+    "verified_positive_intervals_count": 0,
+    "uncertain_intervals_count": 0,
+    "unreviewed_candidate_slots_count": 12,
+    "interpretation_policy": "Candidate discrete call intervals provided by human listener for XC977432 (3 calls: [1.38s, 1.68s], [2.03s, 2.38s], [2.77s, 3.07s]; reported House Crow). For XC1069297, provisional human observation logged (approximately 10\u201320 overlapping Asian Koel sounds spanning [1.20s, 12.95s]; listener very confident; discrete boundaries unsegmented to prevent synthetic fabrication). For XC469478, provisional human observation logged (approximately 20\u201325 Common Myna calls with mixed background sounds; clarified span [1.46s, 68.00s] superseding earlier 68.68s duration exceedance; provisional species uncertainty preserved; unsegmented). Zero intervals marked as verified positive ground truth; provenance and uncertainty strictly preserved. Primary queue remains 100% immutable."
+  },
+  "selected_recordings": [
+    {
+      "recording_id": "XC977432",
+      "species_key": "house_crow",
+      "duration_sec": 4.48,
+      "tier": "SHORT",
+      "sample_rate_hz": 44100,
+      "relative_path": "dataset\\house_crow\\XC977432.mp3",
+      "absolute_path": "c:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\house_crow\\XC977432.mp3",
+      "selection_rationale": "Shortest held-out test recording (4.48s); evaluates boundary setting on brief files and tests whether full 5-slot scaffold is necessary or redundant for single/double calls.",
+      "candidate_slots_count": 5,
+      "human_review_status": "CANDIDATE_INTERVALS_RECORDED_AWAITING_EXPERT_VERIFICATION",
+      "human_listening_observation": {
+        "collection_context": "Conversation human listening session",
+        "reported_sound": "three crow calls",
+        "perceived_species": "house_crow",
+        "species_identification_confidence": "HIGH_REPORTED_PROVISIONAL",
+        "independent_verification": false,
+        "estimated_call_count": 3,
+        "first_call_onset_sec": 1.38,
+        "last_call_offset_sec": 3.07,
+        "activity_span_sec": 1.69,
+        "discrete_call_intervals_provided": true,
+        "candidate_intervals": [
+          {
+            "call_index": 1,
+            "start_time_sec": 1.38,
+            "end_time_sec": 1.68,
+            "duration_sec": 0.3
+          },
+          {
+            "call_index": 2,
+            "start_time_sec": 2.03,
+            "end_time_sec": 2.38,
+            "duration_sec": 0.35
+          },
+          {
+            "call_index": 3,
+            "start_time_sec": 2.77,
+            "end_time_sec": 3.07,
+            "duration_sec": 0.3
+          }
+        ],
+        "notes": "Human reviewer observed three crow calls; species identification reported as House Crow. Candidate intervals: Call 1 (1.38\u20131.68s), Call 2 (2.03\u20132.38s), Call 3 (2.77\u20133.07s). Timestamps are approximate and retain human-observation provenance. Neither species nor boundaries are independently verified; uncertainty is preserved.",
+        "timestamps_validated_against_duration": true
+      }
+    },
+    {
+      "recording_id": "XC1069297",
+      "species_key": "asian_koel",
+      "duration_sec": 12.95,
+      "tier": "MEDIUM",
+      "sample_rate_hz": 48000,
+      "relative_path": "dataset\\asian_koel\\XC1069297.mp3",
+      "absolute_path": "c:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\asian_koel\\XC1069297.mp3",
+      "selection_rationale": "Medium-duration held-out test recording (12.95s); representative of typical bioacoustic files with distinct repetitive tonal whistle bouts.",
+      "candidate_slots_count": 5,
+      "human_review_status": "OBSERVATION_RECORDED_AWAITING_DISCRETE_CALL_TIMING",
+      "human_listening_observation": {
+        "collection_context": "Conversation human listening session",
+        "reported_sound": "overlapping Koel sounds",
+        "perceived_species": "asian_koel",
+        "species_identification_confidence": "VERY_CONFIDENT_PROVISIONAL",
+        "independent_verification": false,
+        "estimated_call_count": "10-20 (overlapping)",
+        "first_call_onset_sec": 1.2,
+        "last_call_offset_sec": 12.95,
+        "activity_span_sec": 11.75,
+        "discrete_call_intervals_provided": false,
+        "provenance": "human_listener_observation",
+        "notes": "Human reviewer very confident in Asian Koel identification. Observed approximately 10\u201320 overlapping Koel sounds spanning 1.20\u201312.95s. Discrete individual call boundaries not provided (overlapping calls present); preserved as provisional observation to prevent fabricating individual call intervals or assuming false continuity.",
+        "timestamps_validated_against_duration": true
+      }
+    },
+    {
+      "recording_id": "XC469478",
+      "species_key": "myna",
+      "duration_sec": 68.33,
+      "tier": "LONG",
+      "sample_rate_hz": 48000,
+      "relative_path": "dataset\\myna\\XC469478.mp3",
+      "absolute_path": "c:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\myna\\XC469478.mp3",
+      "selection_rationale": "Long-duration held-out test recording (68.33s); tests multi-call annotation workflow across extended audio with chatter, pauses, and potential ambient biophony.",
+      "candidate_slots_count": 5,
+      "human_review_status": "OBSERVATION_RECORDED_SPECIES_UNCERTAIN_AWAITING_DISCRETE_CALL_TIMING",
+      "human_listening_observation": {
+        "collection_context": "Conversation human listening session",
+        "reported_sound": "mixed calls and background sounds",
+        "perceived_species": "myna",
+        "species_identification_confidence": "UNCERTAIN_PROVISIONAL",
+        "independent_verification": false,
+        "estimated_call_count": "20-25 (approximate)",
+        "call_distribution": "mixed calls, quiet background noise, different sounds",
+        "first_call_onset_sec": 1.46,
+        "last_call_offset_sec": 68.0,
+        "activity_span_sec": 66.54,
+        "discrete_call_intervals_provided": false,
+        "provenance": "human_listener_observation",
+        "timestamp_discrepancy_history": {
+          "initial_reported_offset_sec": 68.68,
+          "discrepancy_detail": "Initial reported offset 68.68s exceeded physical recording duration (68.33s) by +0.35s.",
+          "clarified_offset_sec": 68.0,
+          "resolution": "Superseded by listener clarification to 68.00s; validated within 68.33s physical duration."
+        },
+        "notes": "Human reviewer noted likely Common Myna, but uncertain (species confidence: UNCERTAIN_PROVISIONAL). Observed approximately 20\u201325 calls with mixed calls, quiet background noise, and different sounds. Activity start: 1.46s; clarified activity end: 68.00s (supersedes earlier 68.68s report which exceeded file duration by 0.35s). Discrete call boundaries not provided; preserved as provisional observation without synthetic subdivision. Independent verification: false.",
+        "timestamps_validated_against_duration": true
+      }
+    }
+  ],
+  "reviewed_intervals": [
+    {
+      "annotation_id": "XC977432_CALL_01",
+      "recording_id": "XC977432",
+      "start_time_sec": 1.38,
+      "end_time_sec": 1.68,
+      "duration_sec": 0.3,
+      "assigned_label": "house_crow",
+      "annotation_status": "CANDIDATE_AWAITING_REVIEW",
+      "reviewer_id": "human_reviewer_conversation_session",
+      "provenance": "human_listener_observation",
+      "is_approximate": true,
+      "independent_verification": false,
+      "notes": "Candidate call 1 of 3 (approximate: 1.38\u20131.68s); species identification reported as House Crow by human listener; acoustic evidence audit: RMS=0.03576, Peak=0.13583, SNR=+1.7dB over ambient, Spectral Centroid=1696Hz; boundaries and species unverified pending independent consensus.",
+      "created_at": "2026-10-21T15:37:36Z"
+    },
+    {
+      "annotation_id": "XC977432_CALL_02",
+      "recording_id": "XC977432",
+      "start_time_sec": 2.03,
+      "end_time_sec": 2.38,
+      "duration_sec": 0.35,
+      "assigned_label": "house_crow",
+      "annotation_status": "CANDIDATE_AWAITING_REVIEW",
+      "reviewer_id": "human_reviewer_conversation_session",
+      "provenance": "human_listener_observation",
+      "is_approximate": true,
+      "independent_verification": false,
+      "notes": "Candidate call 2 of 3 (approximate: 2.03\u20132.38s); species identification reported as House Crow by human listener; acoustic evidence audit: RMS=0.04992, Peak=0.19849, SNR=+4.6dB over ambient, Spectral Centroid=1849Hz; boundaries and species unverified pending independent consensus.",
+      "created_at": "2026-10-21T15:37:36Z"
+    },
+    {
+      "annotation_id": "XC977432_CALL_03",
+      "recording_id": "XC977432",
+      "start_time_sec": 2.77,
+      "end_time_sec": 3.07,
+      "duration_sec": 0.3,
+      "assigned_label": "house_crow",
+      "annotation_status": "CANDIDATE_AWAITING_REVIEW",
+      "reviewer_id": "human_reviewer_conversation_session",
+      "provenance": "human_listener_observation",
+      "is_approximate": true,
+      "independent_verification": false,
+      "notes": "Candidate call 3 of 3 (approximate: 2.77\u20133.07s); species identification reported as House Crow by human listener; acoustic evidence audit: RMS=0.04124, Peak=0.16400, SNR=+3.0dB over ambient, Spectral Centroid=1981Hz; boundaries and species unverified pending independent consensus.",
+      "created_at": "2026-10-21T15:37:36Z"
+    }
+  ]
+}

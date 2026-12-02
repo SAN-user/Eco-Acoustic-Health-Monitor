@@ -1,0 +1,275 @@
+{
+  "candidate_model_d": {
+    "path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\ai\\models\\candidates\\wildlife_model_candidate_phase5_rf.joblib",
+    "classes": [
+      "asian_koel",
+      "background",
+      "bulbul",
+      "house_crow",
+      "myna",
+      "peacock"
+    ],
+    "cv_accuracy": 74.92,
+    "cv_macro_f1": 69.51,
+    "bird_test_accuracy": 43.35,
+    "bird_test_macro_f1": 56.71,
+    "overall_test_accuracy": 44.96,
+    "overall_test_macro_f1": 49.57,
+    "recording_majority_accuracy": 65.79,
+    "recording_majority_macro_f1": 63.45,
+    "per_class_report": {
+      "asian_koel": {
+        "precision": 0.4473684210526316,
+        "recall": 0.7083333333333334,
+        "f1-score": 0.5483870967741935,
+        "support": 24.0
+      },
+      "background": {
+        "precision": 0.0893854748603352,
+        "recall": 0.7619047619047619,
+        "f1-score": 0.16,
+        "support": 21.0
+      },
+      "bulbul": {
+        "precision": 0.5111111111111111,
+        "recall": 0.152317880794702,
+        "f1-score": 0.23469387755102042,
+        "support": 151.0
+      },
+      "house_crow": {
+        "precision": 0.9787234042553191,
+        "recall": 0.6301369863013698,
+        "f1-score": 0.7666666666666667,
+        "support": 73.0
+      },
+      "myna": {
+        "precision": 0.5283018867924528,
+        "recall": 0.5957446808510638,
+        "f1-score": 0.56,
+        "support": 47.0
+      },
+      "peacock": {
+        "precision": 0.9538461538461539,
+        "recall": 0.5585585585585585,
+        "f1-score": 0.7045454545454546,
+        "support": 111.0
+      },
+      "accuracy": 0.4496487119437939,
+      "macro avg": {
+        "precision": 0.5847894086530007,
+        "recall": 0.5678327002906316,
+        "f1-score": 0.4957155159228892,
+        "support": 427.0
+      },
+      "weighted avg": {
+        "precision": 0.6837134311988633,
+        "recall": 0.4496487119437939,
+        "f1-score": 0.49754397647306053,
+        "support": 427.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        1,
+        4,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        16,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        12,
+        114,
+        23,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        17,
+        46,
+        7,
+        1
+      ],
+      [
+        0,
+        19,
+        0,
+        0,
+        28,
+        0
+      ],
+      [
+        7,
+        29,
+        0,
+        0,
+        13,
+        62
+      ]
+    ],
+    "ece_pct": 29.3,
+    "brier_score": 0.7685,
+    "gate": {
+      "accepted_accuracy": 48.0,
+      "coverage_pct": 81.97,
+      "rejection_rate_pct": 18.03
+    }
+  },
+  "held_out_distractors": {
+    "total_recordings": 6,
+    "model_a_false_alerts": 4,
+    "model_c_false_alerts": 3,
+    "model_d_false_alerts": 4,
+    "evaluations": [
+      {
+        "subcategory": "cat_meow",
+        "filename": "cat_1-34094-A-5.wav",
+        "src_id": "34094",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.45,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "peacock",
+          "conf": 0,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_d": {
+          "pred": "peacock",
+          "conf": 0.368,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "subcategory": "dog_bark",
+        "filename": "dog_1-100032-A-0.wav",
+        "src_id": "100032",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.31,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_d": {
+          "pred": "background",
+          "conf": 0.723,
+          "status": "ACCEPTED",
+          "false_alert": false
+        }
+      },
+      {
+        "subcategory": "rooster_crow",
+        "filename": "poultry_rooster_1-26806-A-1.wav",
+        "src_id": "26806",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.41,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "background",
+          "conf": 0,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_d": {
+          "pred": "peacock",
+          "conf": 0.436,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "subcategory": "hen_cluck",
+        "filename": "poultry_hen_1-31251-A-6.wav",
+        "src_id": "31251",
+        "model_a": {
+          "pred": "house_crow",
+          "conf": 0.31,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_c": {
+          "pred": "bulbul",
+          "conf": 0,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_d": {
+          "pred": "bulbul",
+          "conf": 0.388,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "subcategory": "chirping_bird",
+        "filename": "nontarget_chirping_1-100038-A-14.wav",
+        "src_id": "100038",
+        "model_a": {
+          "pred": "myna",
+          "conf": 0.71,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "myna",
+          "conf": 1,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_d": {
+          "pred": "myna",
+          "conf": 0.753,
+          "status": "ACCEPTED",
+          "false_alert": true
+        }
+      },
+      {
+        "subcategory": "sheep_bleat",
+        "filename": "mammal_sheep_1-121951-A-8.wav",
+        "src_id": "121951",
+        "model_a": {
+          "pred": "peacock",
+          "conf": 0.42,
+          "status": "ACCEPTED",
+          "false_alert": true
+        },
+        "model_c": {
+          "pred": "peacock",
+          "conf": 0,
+          "status": "REJECTED",
+          "false_alert": false
+        },
+        "model_d": {
+          "pred": "peacock",
+          "conf": 0.312,
+          "status": "REJECTED",
+          "false_alert": false
+        }
+      }
+    ]
+  }
+}

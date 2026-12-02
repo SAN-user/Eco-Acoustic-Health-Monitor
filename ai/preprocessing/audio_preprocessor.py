@@ -156,8 +156,18 @@ def preprocess_audio_pipeline(
     # 2. Convert to Mono
     mono_signal = convert_to_mono(raw_signal)
 
-    # 3. Peak Normalization
-    normalized_signal = normalize_audio(mono_signal)
+    # Pre-normalization energy metrics & silence detection gate (Fix 1)
+    raw_rms = float(np.sqrt(np.mean(mono_signal ** 2))) if mono_signal.size > 0 else 0.0
+    peak_amplitude = float(np.max(np.abs(mono_signal))) if mono_signal.size > 0 else 0.0
+    SILENCE_RMS_THRESHOLD = 0.00015
+    SILENCE_PEAK_THRESHOLD = 0.0003
+    is_silent = bool(raw_rms < SILENCE_RMS_THRESHOLD and peak_amplitude < SILENCE_PEAK_THRESHOLD)
+
+    # 3. Peak Normalization (skip scaling zero/silent signal to prevent boosting noise floor)
+    if is_silent or peak_amplitude < 1e-7:
+        normalized_signal = mono_signal.astype(np.float32)
+    else:
+        normalized_signal = normalize_audio(mono_signal)
 
     # 4. Generate Mel Spectrogram (Power & dB)
     mel_spec, spec_db = generate_mel_spectrogram(
@@ -174,6 +184,10 @@ def preprocess_audio_pipeline(
         "file_path": str(path),
         "filename": path.name,
         "waveform": normalized_signal,
+        "raw_waveform": mono_signal,
+        "raw_rms": round(raw_rms, 6),
+        "peak_amplitude": round(peak_amplitude, 6),
+        "is_silent": is_silent,
         "sample_rate": sr,
         "duration": round(duration_sec, 2),
         "initial_channels": initial_channels,

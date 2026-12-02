@@ -1,0 +1,513 @@
+{
+  "model_a_production": {
+    "path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\ai\\models\\wildlife_model.joblib",
+    "classes": [
+      "asian_koel",
+      "bulbul",
+      "house_crow",
+      "myna",
+      "peacock"
+    ],
+    "bird_test_accuracy": 52.46,
+    "bird_test_macro_f1": 52.43,
+    "background_false_positive_rate": 100.0,
+    "gate": {
+      "total_segments": 427,
+      "accepted_count": 339,
+      "accepted_accuracy": 58.41,
+      "coverage_pct": 79.39,
+      "rejected_count": 88,
+      "rejection_rate_pct": 20.61,
+      "rejection_reasons": {
+        "Low Confidence": 48,
+        "Low Margin": 40
+      }
+    }
+  },
+  "model_b_phase2_candidate": {
+    "path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\ai\\models\\candidates\\wildlife_model_candidate_rf.joblib",
+    "classes": [
+      "asian_koel",
+      "bulbul",
+      "house_crow",
+      "myna",
+      "peacock"
+    ],
+    "bird_test_accuracy": 52.71,
+    "bird_test_macro_f1": 52.87,
+    "background_false_positive_rate": 100.0,
+    "gate": {
+      "total_segments": 427,
+      "accepted_count": 328,
+      "accepted_accuracy": 61.28,
+      "coverage_pct": 76.81,
+      "rejected_count": 99,
+      "rejection_rate_pct": 23.19,
+      "rejection_reasons": {
+        "Low Confidence": 68,
+        "Low Margin": 31
+      }
+    }
+  },
+  "model_c_6class_candidate": {
+    "path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\ai\\models\\candidates\\wildlife_model_candidate_6class_rf.joblib",
+    "classes": [
+      "asian_koel",
+      "background",
+      "bulbul",
+      "house_crow",
+      "myna",
+      "peacock"
+    ],
+    "cv_accuracy": 69.85,
+    "cv_macro_f1": 67.92,
+    "bird_test_accuracy": 52.22,
+    "bird_test_macro_f1": 53.47,
+    "overall_test_accuracy": 53.86,
+    "overall_test_macro_f1": 55.05,
+    "background_recall": 85.71,
+    "background_precision": 51.43,
+    "background_false_positive_detections": 3,
+    "classification_report": {
+      "asian_koel": {
+        "precision": 0.14049586776859505,
+        "recall": 0.7083333333333334,
+        "f1-score": 0.23448275862068965,
+        "support": 24.0
+      },
+      "background": {
+        "precision": 0.5142857142857142,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.6428571428571429,
+        "support": 21.0
+      },
+      "bulbul": {
+        "precision": 0.6410256410256411,
+        "recall": 0.16556291390728478,
+        "f1-score": 0.2631578947368421,
+        "support": 151.0
+      },
+      "house_crow": {
+        "precision": 0.9111111111111111,
+        "recall": 0.5616438356164384,
+        "f1-score": 0.6949152542372882,
+        "support": 73.0
+      },
+      "myna": {
+        "precision": 0.47,
+        "recall": 1.0,
+        "f1-score": 0.6394557823129252,
+        "support": 47.0
+      },
+      "peacock": {
+        "precision": 0.9425287356321839,
+        "recall": 0.7387387387387387,
+        "f1-score": 0.8282828282828283,
+        "support": 111.0
+      },
+      "accuracy": 0.5386416861826698,
+      "macro avg": {
+        "precision": 0.6032411783038741,
+        "recall": 0.6719036131231088,
+        "f1-score": 0.550525276841286,
+        "support": 427.0
+      },
+      "weighted avg": {
+        "precision": 0.7123854177695588,
+        "recall": 0.5386416861826698,
+        "f1-score": 0.5423584486641293,
+        "support": 427.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        3,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        18,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        92,
+        0,
+        25,
+        1,
+        33,
+        0
+      ],
+      [
+        5,
+        5,
+        10,
+        41,
+        7,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        47,
+        0
+      ],
+      [
+        7,
+        12,
+        0,
+        0,
+        10,
+        82
+      ]
+    ],
+    "gate": {
+      "total_segments": 427,
+      "accepted_count": 317,
+      "accepted_accuracy": 64.04,
+      "coverage_pct": 74.24,
+      "rejected_count": 110,
+      "rejection_rate_pct": 25.76,
+      "rejection_reasons": {
+        "Low Confidence": 75,
+        "Low Margin": 35
+      }
+    }
+  },
+  "noise_mixture_results": [
+    {
+      "species": "peacock",
+      "noise": "rain",
+      "snr_db": 10,
+      "true_label": "peacock",
+      "pred_a": "asian_koel",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "peacock",
+      "noise": "rain",
+      "snr_db": 5,
+      "true_label": "peacock",
+      "pred_a": "asian_koel",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "peacock",
+      "noise": "wind",
+      "snr_db": 10,
+      "true_label": "peacock",
+      "pred_a": "peacock",
+      "pred_b": "peacock",
+      "pred_c": "peacock",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "peacock",
+      "noise": "wind",
+      "snr_db": 5,
+      "true_label": "peacock",
+      "pred_a": "peacock",
+      "pred_b": "peacock",
+      "pred_c": "peacock",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "peacock",
+      "noise": "engine",
+      "snr_db": 10,
+      "true_label": "peacock",
+      "pred_a": "asian_koel",
+      "pred_b": "peacock",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": true,
+      "correct_c": false
+    },
+    {
+      "species": "peacock",
+      "noise": "engine",
+      "snr_db": 5,
+      "true_label": "peacock",
+      "pred_a": "asian_koel",
+      "pred_b": "peacock",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": true,
+      "correct_c": false
+    },
+    {
+      "species": "asian_koel",
+      "noise": "rain",
+      "snr_db": 10,
+      "true_label": "asian_koel",
+      "pred_a": "asian_koel",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "asian_koel",
+      "noise": "rain",
+      "snr_db": 5,
+      "true_label": "asian_koel",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "myna",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "asian_koel",
+      "noise": "wind",
+      "snr_db": 10,
+      "true_label": "asian_koel",
+      "pred_a": "myna",
+      "pred_b": "bulbul",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": true
+    },
+    {
+      "species": "asian_koel",
+      "noise": "wind",
+      "snr_db": 5,
+      "true_label": "asian_koel",
+      "pred_a": "bulbul",
+      "pred_b": "bulbul",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": true
+    },
+    {
+      "species": "asian_koel",
+      "noise": "engine",
+      "snr_db": 10,
+      "true_label": "asian_koel",
+      "pred_a": "asian_koel",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "asian_koel",
+      "noise": "engine",
+      "snr_db": 5,
+      "true_label": "asian_koel",
+      "pred_a": "asian_koel",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "bulbul",
+      "noise": "rain",
+      "snr_db": 10,
+      "true_label": "bulbul",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "myna",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "bulbul",
+      "noise": "rain",
+      "snr_db": 5,
+      "true_label": "bulbul",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "myna",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "bulbul",
+      "noise": "wind",
+      "snr_db": 10,
+      "true_label": "bulbul",
+      "pred_a": "bulbul",
+      "pred_b": "bulbul",
+      "pred_c": "bulbul",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "bulbul",
+      "noise": "wind",
+      "snr_db": 5,
+      "true_label": "bulbul",
+      "pred_a": "bulbul",
+      "pred_b": "bulbul",
+      "pred_c": "bulbul",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "bulbul",
+      "noise": "engine",
+      "snr_db": 10,
+      "true_label": "bulbul",
+      "pred_a": "peacock",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "bulbul",
+      "noise": "engine",
+      "snr_db": 5,
+      "true_label": "bulbul",
+      "pred_a": "peacock",
+      "pred_b": "asian_koel",
+      "pred_c": "asian_koel",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "myna",
+      "noise": "rain",
+      "snr_db": 10,
+      "true_label": "myna",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "asian_koel",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": false
+    },
+    {
+      "species": "myna",
+      "noise": "rain",
+      "snr_db": 5,
+      "true_label": "myna",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "myna",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "myna",
+      "noise": "wind",
+      "snr_db": 10,
+      "true_label": "myna",
+      "pred_a": "house_crow",
+      "pred_b": "house_crow",
+      "pred_c": "house_crow",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "myna",
+      "noise": "wind",
+      "snr_db": 5,
+      "true_label": "myna",
+      "pred_a": "house_crow",
+      "pred_b": "house_crow",
+      "pred_c": "house_crow",
+      "correct_a": false,
+      "correct_b": false,
+      "correct_c": false
+    },
+    {
+      "species": "myna",
+      "noise": "engine",
+      "snr_db": 10,
+      "true_label": "myna",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "myna",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    },
+    {
+      "species": "myna",
+      "noise": "engine",
+      "snr_db": 5,
+      "true_label": "myna",
+      "pred_a": "myna",
+      "pred_b": "myna",
+      "pred_c": "myna",
+      "correct_a": true,
+      "correct_b": true,
+      "correct_c": true
+    }
+  ],
+  "unknown_animals": [
+    {
+      "animal": "Dog",
+      "model_a": {
+        "pred": "house_crow",
+        "conf": 0.31,
+        "gate": "REJECTED"
+      },
+      "model_b": {
+        "pred": "house_crow",
+        "conf": 0.48900872467745526,
+        "gate": "ACCEPTED"
+      },
+      "model_c": {
+        "pred": "background",
+        "conf": 0.40334824085443277,
+        "gate": "REJECTED"
+      }
+    },
+    {
+      "animal": "Cat",
+      "model_a": {
+        "pred": "peacock",
+        "conf": 0.45,
+        "gate": "ACCEPTED"
+      },
+      "model_b": {
+        "pred": "peacock",
+        "conf": 0.3389986772486773,
+        "gate": "REJECTED"
+      },
+      "model_c": {
+        "pred": "peacock",
+        "conf": 0.377533189033189,
+        "gate": "ACCEPTED"
+      }
+    }
+  ]
+}

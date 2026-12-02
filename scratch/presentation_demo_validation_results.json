@@ -1,0 +1,330 @@
+[
+  {
+    "status": "SUCCESS",
+    "file_path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\background\\silence_digital_zero.wav",
+    "filename": "silence_digital_zero.wav",
+    "category": "Silence / Near-Silence",
+    "preprocessing": {
+      "duration_sec": 5.0,
+      "raw_rms": 0.0,
+      "peak_amplitude": 0.0,
+      "is_silent": true,
+      "prep_latency_sec": 2.641
+    },
+    "ast_inference": {
+      "predicted_class": "Silence",
+      "confidence": 0.515,
+      "confidence_pct": 51.5,
+      "category": "Other / Ambient",
+      "top_5": [
+        {
+          "class": "Silence",
+          "pct": 51.5
+        },
+        {
+          "class": "Music",
+          "pct": 12.21
+        },
+        {
+          "class": "Sound effect",
+          "pct": 3.65
+        },
+        {
+          "class": "Speech",
+          "pct": 2.34
+        },
+        {
+          "class": "Vehicle",
+          "pct": 1.36
+        }
+      ],
+      "threat_detected": false,
+      "threat_title": "Natural Soundscape Detected",
+      "ast_latency_sec": 3.297
+    },
+    "wildlife_inference": {
+      "result_state": "SILENCE",
+      "state_title": "Silence / Low Energy",
+      "predicted_species": "No Audio Detected (Silence)",
+      "raw_species_key": "silence",
+      "confidence": 0.0,
+      "confidence_pct": 0.0,
+      "margin": 0.0,
+      "is_animal_detected": false,
+      "is_species_confident": false,
+      "top_predictions": [],
+      "wildlife_latency_sec": 0.267
+    },
+    "total_latency_sec": 6.205
+  },
+  {
+    "status": "SUCCESS",
+    "file_path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\background\\speech_kennysvoice_illusion.wav",
+    "filename": "speech_kennysvoice_illusion.wav",
+    "category": "Non-Target / Speech",
+    "preprocessing": {
+      "duration_sec": 22.69,
+      "raw_rms": 0.177611,
+      "peak_amplitude": 0.905672,
+      "is_silent": false,
+      "prep_latency_sec": 0.042
+    },
+    "ast_inference": {
+      "predicted_class": "Speech synthesizer",
+      "confidence": 0.7786,
+      "confidence_pct": 77.86,
+      "category": "Other / Ambient",
+      "top_5": [
+        {
+          "class": "Speech synthesizer",
+          "pct": 77.86
+        },
+        {
+          "class": "Speech",
+          "pct": 77.36
+        },
+        {
+          "class": "Male speech, man speaking",
+          "pct": 7.31
+        },
+        {
+          "class": "Narration, monologue",
+          "pct": 6.06
+        },
+        {
+          "class": "Chop",
+          "pct": 2.39
+        }
+      ],
+      "threat_detected": false,
+      "threat_title": "Natural Soundscape Detected",
+      "ast_latency_sec": 3.473
+    },
+    "wildlife_inference": {
+      "result_state": "NO_ANIMAL",
+      "state_title": "No Animal Sound Detected",
+      "predicted_species": "No Animal Sound Detected",
+      "raw_species_key": "no_animal",
+      "confidence": 0.0,
+      "confidence_pct": 0.0,
+      "margin": 0.0,
+      "is_animal_detected": false,
+      "is_species_confident": false,
+      "top_predictions": [],
+      "wildlife_latency_sec": 0.122
+    },
+    "total_latency_sec": 3.638
+  },
+  {
+    "status": "SUCCESS",
+    "file_path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\background\\engine_1-18527-A-44.wav",
+    "filename": "engine_1-18527-A-44.wav",
+    "category": "Non-Target / Traffic Engine",
+    "preprocessing": {
+      "duration_sec": 5.0,
+      "raw_rms": 0.075728,
+      "peak_amplitude": 0.301814,
+      "is_silent": false,
+      "prep_latency_sec": 0.01
+    },
+    "ast_inference": {
+      "predicted_class": "Vehicle",
+      "confidence": 0.3983,
+      "confidence_pct": 39.83,
+      "category": "Potential Threat",
+      "top_5": [
+        {
+          "class": "Vehicle",
+          "pct": 39.83
+        },
+        {
+          "class": "Engine",
+          "pct": 15.71
+        },
+        {
+          "class": "Heavy engine (low frequency)",
+          "pct": 13.29
+        },
+        {
+          "class": "Vibration",
+          "pct": 11.04
+        },
+        {
+          "class": "Idling",
+          "pct": 10.79
+        }
+      ],
+      "threat_detected": true,
+      "threat_title": "Potential Anthropogenic Sound: Vehicle",
+      "ast_latency_sec": 1.01
+    },
+    "wildlife_inference": {
+      "result_state": "NO_ANIMAL",
+      "state_title": "No Animal Sound Detected",
+      "predicted_species": "No Animal Sound Detected",
+      "raw_species_key": "no_animal",
+      "confidence": 0.0,
+      "confidence_pct": 0.0,
+      "margin": 0.0,
+      "is_animal_detected": false,
+      "is_species_confident": false,
+      "top_predictions": [],
+      "wildlife_latency_sec": 0.026
+    },
+    "total_latency_sec": 1.046
+  },
+  {
+    "status": "SUCCESS",
+    "file_path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\house_crow\\XC977432.mp3",
+    "filename": "XC977432.mp3",
+    "category": "Target Bird / House Crow",
+    "preprocessing": {
+      "duration_sec": 4.48,
+      "raw_rms": 0.031258,
+      "peak_amplitude": 0.196091,
+      "is_silent": false,
+      "prep_latency_sec": 0.009
+    },
+    "ast_inference": {
+      "predicted_class": "Crow",
+      "confidence": 0.7925,
+      "confidence_pct": 79.25,
+      "category": "Wildlife / Environmental",
+      "top_5": [
+        {
+          "class": "Crow",
+          "pct": 79.25
+        },
+        {
+          "class": "Caw",
+          "pct": 76.36
+        },
+        {
+          "class": "Animal",
+          "pct": 35.97
+        },
+        {
+          "class": "Bird",
+          "pct": 24.77
+        },
+        {
+          "class": "Speech",
+          "pct": 3.92
+        }
+      ],
+      "threat_detected": false,
+      "threat_title": "Natural Soundscape Detected",
+      "ast_latency_sec": 0.928
+    },
+    "wildlife_inference": {
+      "result_state": "SPECIES_UNCERTAIN",
+      "state_title": "Animal Detected \u2014 Species Uncertain",
+      "predicted_species": "Species Uncertain",
+      "raw_species_key": "uncertain",
+      "confidence": 0.34,
+      "confidence_pct": 34.0,
+      "margin": 0.13,
+      "is_animal_detected": true,
+      "is_species_confident": false,
+      "top_predictions": [
+        {
+          "species_key": "house_crow",
+          "species": "House Crow",
+          "probability": 0.34,
+          "pct": 34.0
+        },
+        {
+          "species_key": "peacock",
+          "species": "Indian Peafowl / Peacock",
+          "probability": 0.21,
+          "pct": 21.0
+        },
+        {
+          "species_key": "bulbul",
+          "species": "Red-vented Bulbul",
+          "probability": 0.17,
+          "pct": 17.0
+        }
+      ],
+      "wildlife_latency_sec": 0.081
+    },
+    "total_latency_sec": 1.019
+  },
+  {
+    "status": "SUCCESS",
+    "file_path": "C:\\Users\\HP\\Desktop\\Eco-Acoustic\\dataset\\peacock\\XC1004128.mp3",
+    "filename": "XC1004128.mp3",
+    "category": "Target Bird / Indian Peafowl",
+    "preprocessing": {
+      "duration_sec": 7.52,
+      "raw_rms": 0.040929,
+      "peak_amplitude": 0.391922,
+      "is_silent": false,
+      "prep_latency_sec": 0.029
+    },
+    "ast_inference": {
+      "predicted_class": "Animal",
+      "confidence": 0.277,
+      "confidence_pct": 27.7,
+      "category": "Wildlife / Environmental",
+      "top_5": [
+        {
+          "class": "Animal",
+          "pct": 27.7
+        },
+        {
+          "class": "Cat",
+          "pct": 15.39
+        },
+        {
+          "class": "Speech",
+          "pct": 15.01
+        },
+        {
+          "class": "Meow",
+          "pct": 11.78
+        },
+        {
+          "class": "Domestic animals, pets",
+          "pct": 8.07
+        }
+      ],
+      "threat_detected": false,
+      "threat_title": "Natural Soundscape Detected",
+      "ast_latency_sec": 1.047
+    },
+    "wildlife_inference": {
+      "result_state": "SPECIES_DETECTED",
+      "state_title": "Supported Species Detected: Indian Peafowl / Peacock",
+      "predicted_species": "Indian Peafowl / Peacock",
+      "raw_species_key": "peacock",
+      "confidence": 0.62,
+      "confidence_pct": 62.0,
+      "margin": 0.36,
+      "is_animal_detected": true,
+      "is_species_confident": true,
+      "top_predictions": [
+        {
+          "species_key": "peacock",
+          "species": "Indian Peafowl / Peacock",
+          "probability": 0.62,
+          "pct": 62.0
+        },
+        {
+          "species_key": "asian_koel",
+          "species": "Asian Koel",
+          "probability": 0.26,
+          "pct": 26.0
+        },
+        {
+          "species_key": "house_crow",
+          "species": "House Crow",
+          "probability": 0.07,
+          "pct": 7.0
+        }
+      ],
+      "wildlife_latency_sec": 0.072
+    },
+    "total_latency_sec": 1.147
+  }
+]

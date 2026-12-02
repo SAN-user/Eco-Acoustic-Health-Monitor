@@ -1,0 +1,2153 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "EAHM Phase 7D Human Review Queue for Call-Level Ground Truth Verification",
+  "policy": "No interval is counted as verified biological ground truth without human ornithological inspection.",
+  "summary": {
+    "total_recordings": 30,
+    "verified_intervals_count": 0,
+    "unreviewed_intervals_count": 170,
+    "status": "AWAITING_HUMAN_EXPERT_ANNOTATION"
+  },
+  "recordings": [
+    {
+      "recording_id": "XC1069297",
+      "filename": "XC1069297.mp3",
+      "species_key": "asian_koel",
+      "relative_path": "dataset\\asian_koel\\XC1069297.mp3",
+      "duration_sec": 12.95,
+      "intervals": [
+        {
+          "interval_id": "XC1069297_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069297_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069297_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069297_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069297_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1069344",
+      "filename": "XC1069344.mp3",
+      "species_key": "asian_koel",
+      "relative_path": "dataset\\asian_koel\\XC1069344.mp3",
+      "duration_sec": 7.82,
+      "intervals": [
+        {
+          "interval_id": "XC1069344_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069344_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069344_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069344_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1069344_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1071405",
+      "filename": "XC1071405.mp3",
+      "species_key": "asian_koel",
+      "relative_path": "dataset\\asian_koel\\XC1071405.mp3",
+      "duration_sec": 12.45,
+      "intervals": [
+        {
+          "interval_id": "XC1071405_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1071405_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1071405_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1071405_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1071405_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1096403",
+      "filename": "XC1096403.mp3",
+      "species_key": "asian_koel",
+      "relative_path": "dataset\\asian_koel\\XC1096403.mp3",
+      "duration_sec": 23.67,
+      "intervals": [
+        {
+          "interval_id": "XC1096403_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096403_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096403_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096403_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096403_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1136884",
+      "filename": "XC1136884.mp3",
+      "species_key": "asian_koel",
+      "relative_path": "dataset\\asian_koel\\XC1136884.mp3",
+      "duration_sec": 20.56,
+      "intervals": [
+        {
+          "interval_id": "XC1136884_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1136884_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1136884_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1136884_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1136884_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "asian_koel",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1104093",
+      "filename": "XC1104093.mp3",
+      "species_key": "bulbul",
+      "relative_path": "dataset\\bulbul\\XC1104093.mp3",
+      "duration_sec": 14.69,
+      "intervals": [
+        {
+          "interval_id": "XC1104093_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104093_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104093_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104093_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104093_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1107305",
+      "filename": "XC1107305.mp3",
+      "species_key": "bulbul",
+      "relative_path": "dataset\\bulbul\\XC1107305.mp3",
+      "duration_sec": 26.25,
+      "intervals": [
+        {
+          "interval_id": "XC1107305_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1107305_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1107305_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1107305_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1107305_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1155855",
+      "filename": "XC1155855.mp3",
+      "species_key": "bulbul",
+      "relative_path": "dataset\\bulbul\\XC1155855.mp3",
+      "duration_sec": 25.08,
+      "intervals": [
+        {
+          "interval_id": "XC1155855_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1155855_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1155855_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1155855_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1155855_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC509417",
+      "filename": "XC509417.mp3",
+      "species_key": "bulbul",
+      "relative_path": "dataset\\bulbul\\XC509417.mp3",
+      "duration_sec": 326.44,
+      "intervals": [
+        {
+          "interval_id": "XC509417_int_01",
+          "start_time_sec": 5.74,
+          "end_time_sec": 5.9,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_02",
+          "start_time_sec": 9.41,
+          "end_time_sec": 9.57,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_03",
+          "start_time_sec": 27.58,
+          "end_time_sec": 27.74,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_04",
+          "start_time_sec": 39.02,
+          "end_time_sec": 39.18,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_05",
+          "start_time_sec": 46.32,
+          "end_time_sec": 46.48,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_06",
+          "start_time_sec": 51.04,
+          "end_time_sec": 51.2,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_07",
+          "start_time_sec": 55.07,
+          "end_time_sec": 55.23,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_08",
+          "start_time_sec": 70.93,
+          "end_time_sec": 71.12,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_09",
+          "start_time_sec": 83.87,
+          "end_time_sec": 84.03,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_10",
+          "start_time_sec": 181.7,
+          "end_time_sec": 181.89,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_11",
+          "start_time_sec": 203.84,
+          "end_time_sec": 204.0,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_12",
+          "start_time_sec": 204.22,
+          "end_time_sec": 204.38,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_13",
+          "start_time_sec": 207.89,
+          "end_time_sec": 208.18,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_14",
+          "start_time_sec": 211.62,
+          "end_time_sec": 211.92,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_15",
+          "start_time_sec": 225.66,
+          "end_time_sec": 225.82,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_16",
+          "start_time_sec": 241.05,
+          "end_time_sec": 241.35,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_17",
+          "start_time_sec": 257.4,
+          "end_time_sec": 257.7,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_18",
+          "start_time_sec": 266.15,
+          "end_time_sec": 266.45,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_19",
+          "start_time_sec": 278.2,
+          "end_time_sec": 278.5,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_20",
+          "start_time_sec": 293.1,
+          "end_time_sec": 293.4,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_21",
+          "start_time_sec": 295.5,
+          "end_time_sec": 295.8,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_22",
+          "start_time_sec": 296.2,
+          "end_time_sec": 296.5,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_23",
+          "start_time_sec": 312.1,
+          "end_time_sec": 312.4,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_24",
+          "start_time_sec": 313.2,
+          "end_time_sec": 313.5,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        },
+        {
+          "interval_id": "XC509417_int_25",
+          "start_time_sec": 316.4,
+          "end_time_sec": 316.7,
+          "provisional_label": "bulbul",
+          "verified_label": null,
+          "annotation_status": "HEURISTIC_STFT_PROVISIONAL_UNCONFIRMED",
+          "reviewer": null,
+          "source_provenance": "Phase 4 automated STFT energy peak tracker (heuristic; requires independent biological verification)",
+          "notes": "Brief burst (<0.3s) in long recording. Redundancy note: overlaps with neighboring windows."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1104274",
+      "filename": "XC1104274.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC1104274.mp3",
+      "duration_sec": 10.1,
+      "intervals": [
+        {
+          "interval_id": "XC1104274_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104274_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104274_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104274_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1104274_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1138237",
+      "filename": "XC1138237.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC1138237.mp3",
+      "duration_sec": 19.93,
+      "intervals": [
+        {
+          "interval_id": "XC1138237_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138237_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138237_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138237_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138237_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1138238",
+      "filename": "XC1138238.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC1138238.mp3",
+      "duration_sec": 39.13,
+      "intervals": [
+        {
+          "interval_id": "XC1138238_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138238_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138238_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138238_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1138238_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1151974",
+      "filename": "XC1151974.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC1151974.mp3",
+      "duration_sec": 28.93,
+      "intervals": [
+        {
+          "interval_id": "XC1151974_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151974_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151974_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151974_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151974_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1151978",
+      "filename": "XC1151978.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC1151978.mp3",
+      "duration_sec": 12.68,
+      "intervals": [
+        {
+          "interval_id": "XC1151978_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151978_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151978_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151978_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1151978_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1157333",
+      "filename": "XC1157333.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC1157333.mp3",
+      "duration_sec": 23.04,
+      "intervals": [
+        {
+          "interval_id": "XC1157333_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1157333_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1157333_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1157333_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1157333_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC951396",
+      "filename": "XC951396.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC951396.mp3",
+      "duration_sec": 72.02,
+      "intervals": [
+        {
+          "interval_id": "XC951396_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951396_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951396_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951396_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951396_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC977432",
+      "filename": "XC977432.mp3",
+      "species_key": "house_crow",
+      "relative_path": "dataset\\house_crow\\XC977432.mp3",
+      "duration_sec": 4.48,
+      "intervals": [
+        {
+          "interval_id": "XC977432_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC977432_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC977432_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC977432_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC977432_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "house_crow",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC469478",
+      "filename": "XC469478.mp3",
+      "species_key": "myna",
+      "relative_path": "dataset\\myna\\XC469478.mp3",
+      "duration_sec": 68.33,
+      "intervals": [
+        {
+          "interval_id": "XC469478_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC469478_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC469478_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC469478_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC469478_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC499658",
+      "filename": "XC499658.mp3",
+      "species_key": "myna",
+      "relative_path": "dataset\\myna\\XC499658.mp3",
+      "duration_sec": 31.4,
+      "intervals": [
+        {
+          "interval_id": "XC499658_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC499658_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC499658_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC499658_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC499658_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC652569",
+      "filename": "XC652569.mp3",
+      "species_key": "myna",
+      "relative_path": "dataset\\myna\\XC652569.mp3",
+      "duration_sec": 28.09,
+      "intervals": [
+        {
+          "interval_id": "XC652569_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC652569_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC652569_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC652569_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC652569_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "myna",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1075085",
+      "filename": "XC1075085.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC1075085.mp3",
+      "duration_sec": 40.6,
+      "intervals": [
+        {
+          "interval_id": "XC1075085_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1075085_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1075085_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1075085_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1075085_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1085991",
+      "filename": "XC1085991.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC1085991.mp3",
+      "duration_sec": 10.61,
+      "intervals": [
+        {
+          "interval_id": "XC1085991_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1085991_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1085991_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1085991_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1085991_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1096392",
+      "filename": "XC1096392.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC1096392.mp3",
+      "duration_sec": 12.72,
+      "intervals": [
+        {
+          "interval_id": "XC1096392_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096392_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096392_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096392_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096392_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1096393",
+      "filename": "XC1096393.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC1096393.mp3",
+      "duration_sec": 9.35,
+      "intervals": [
+        {
+          "interval_id": "XC1096393_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096393_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096393_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096393_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096393_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC1096595",
+      "filename": "XC1096595.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC1096595.mp3",
+      "duration_sec": 5.29,
+      "intervals": [
+        {
+          "interval_id": "XC1096595_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096595_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096595_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096595_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC1096595_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC951920",
+      "filename": "XC951920.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC951920.mp3",
+      "duration_sec": 69.07,
+      "intervals": [
+        {
+          "interval_id": "XC951920_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951920_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951920_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951920_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC951920_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC952073",
+      "filename": "XC952073.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC952073.mp3",
+      "duration_sec": 18.95,
+      "intervals": [
+        {
+          "interval_id": "XC952073_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952073_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952073_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952073_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952073_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC952081",
+      "filename": "XC952081.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC952081.mp3",
+      "duration_sec": 106.57,
+      "intervals": [
+        {
+          "interval_id": "XC952081_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952081_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952081_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952081_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952081_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC952178",
+      "filename": "XC952178.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC952178.mp3",
+      "duration_sec": 26.0,
+      "intervals": [
+        {
+          "interval_id": "XC952178_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952178_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952178_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952178_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC952178_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    },
+    {
+      "recording_id": "XC979542",
+      "filename": "XC979542.mp3",
+      "species_key": "peacock",
+      "relative_path": "dataset\\peacock\\XC979542.mp3",
+      "duration_sec": 14.61,
+      "intervals": [
+        {
+          "interval_id": "XC979542_slot_01",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC979542_slot_02",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC979542_slot_03",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC979542_slot_04",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        },
+        {
+          "interval_id": "XC979542_slot_05",
+          "start_time_sec": null,
+          "end_time_sec": null,
+          "provisional_label": "peacock",
+          "verified_label": null,
+          "annotation_status": "UNREVIEWED_AWAITING_HUMAN_TIMESTAMPS",
+          "reviewer": null,
+          "source_provenance": "Whole-file Xeno-Canto metadata only. Call boundaries unverified.",
+          "notes": "Requires human reviewer to listen and inspect spectrogram in Audacity/Sonic Visualiser."
+        }
+      ]
+    }
+  ]
+}
